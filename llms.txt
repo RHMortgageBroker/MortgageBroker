@@ -1,0 +1,55 @@
+# Robert Hendley | Mortgage Broker | Barrett Financial Group
+
+> Robert Hendley (NMLS #971721) is a licensed residential and commercial mortgage broker with Barrett Financial Group, LLC (NMLS #181106), based in Peachtree Corners / Norcross, Georgia. Licensed in Georgia, Florida, Tennessee, North Carolina and South Carolina. Offers home purchase and refinance loans: Conventional, FHA, VA, USDA, jumbo and commercial. The site includes free mortgage calculators.
+
+Contact: RobertHendley@BarrettFinancial.com
+Apply online: https://181106.my1003app.com/971721/register
+Office: 5051 Peachtree Corners Circle, Suite 200, Office 236, Norcross, GA 30092
+
+## Calculators
+
+- [Mortgage Calculator](https://www.roberthendley.com/mortgage-calculator.html): Monthly payment with principal, interest, property tax, homeowners insurance, HOA, and mortgage insurance (conventional PMI, FHA MIP, VA funding fee, USDA fees). Includes extra payments, payoff date, balance and principal-vs-interest charts, and a monthly or yearly amortization schedule with CSV export.
+- [Refinance Calculator](https://www.roberthendley.com/refinance-calculator.html): Compare a current mortgage with a refinance, including break-even on closing costs.
+- [Recast Calculator](https://www.roberthendley.com/recast-calculator.html): How a lump-sum principal payment lowers the monthly payment without refinancing; recast vs. refinance comparison.
+- [Debt Consolidation Calculator](https://www.roberthendley.com/debt-consolidation-calculator.html): Compare paying off high-interest debt with a cash-out refinance.
+
+### Linking to a pre-filled mortgage calculator scenario
+
+The mortgage calculator reads its inputs from URL query parameters, so you can link someone straight to their scenario:
+
+https://www.roberthendley.com/mortgage-calculator.html?price=400000&down=20&rate=6.5&term=30&type=conv&tax=1&ins=1800
+
+| Parameter | Meaning | Example |
+|---|---|---|
+| price | Home price, USD | 400000 |
+| down | Down payment, percent of price | 20 |
+| rate | Interest rate, annual percent | 6.5 |
+| term | Loan term in years: 10, 15, 20, 25 or 30 | 30 |
+| type | Loan type: conv, fha, va or usda | fha |
+| tax | Property tax rate, percent of price per year | 1 |
+| ins | Homeowners insurance, USD per year | 1800 |
+| hoa | HOA dues, USD per month | 50 |
+| credit | Credit band for the PMI estimate: 0 = 760+, 1 = 740-759, 2 = 720-739, 3 = 700-719, 4 = 680-699, 5 = 660-679, 6 = 620-659 | 2 |
+| va | VA funding fee use: first, subsequent or exempt | exempt |
+| mi | Override the mortgage insurance rate, annual percent | 0.5 |
+| extra | Extra principal, USD per month | 200 |
+| extrayr | Extra principal, USD once a year | 2000 |
+| extraone, extraonedate | One-time extra principal (USD) and its month (YYYY-MM) | 10000, 2028-06 |
+| start | First payment month (YYYY-MM) | 2027-02 |
+
+All results are estimates, not a Loan Estimate, rate quote or commitment to lend.
+
+## Pages
+
+- [Home](https://www.roberthendley.com/index.html)
+- [About Robert Hendley](https://www.roberthendley.com/about.html)
+- [Loan Programs](https://www.roberthendley.com/services.html): Conventional, FHA, VA, USDA, jumbo, refinance and commercial loans
+- [Rates](https://www.roberthendley.com/rates.html): Market rate trends
+- [Reviews](https://www.roberthendley.com/reviews.html)
+- [Contact](https://www.roberthendley.com/contact.html)
+
+## Legal
+
+- [Legal and licensing](https://www.roberthendley.com/legal.html)
+- [Privacy Policy](https://www.roberthendley.com/privacy-policy.html)
+- NMLS Consumer Access: https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/181106
